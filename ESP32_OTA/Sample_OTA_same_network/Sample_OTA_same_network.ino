@@ -3,8 +3,8 @@
 #include <WiFi.h>
 #include <ArduinoOTA.h>
 
-const char* ssid = "khadgisujan"; // Replace with your WiFi SSID
-const char* password = "CLB279EF91"; // Replace with your WiFi password
+const char* ssid = "YOUR_WIFI_SSID"; // Replace with your WiFi SSID
+const char* password = "YOUR_WIFI_PASSWORD"; // Replace with your WiFi password
 
 void setup() {
   Serial.begin(115200);
