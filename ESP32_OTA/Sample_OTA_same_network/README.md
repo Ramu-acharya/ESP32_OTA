@@ -39,4 +39,6 @@ With OTA updates, you can easily push new features and bug fixes to your ESP32 d
 
 ---
 
+Keep `ArduinoOTA.handle()` running in `loop()` in every sketch you upload, or the next OTA update will not work. If your board has no `LED_BUILTIN`, set your own LED pin.
+
 Feel free to contribute to this guide or suggest improvements!
